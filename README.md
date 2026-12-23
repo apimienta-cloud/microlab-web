@@ -2,11 +2,23 @@
 
 Landing page de una sola pagina para Microlab (tecnologia aplicada al diagnostico clinico, Uruguay).
 
+Publicado en: https://apimienta-cloud.github.io/microlab-web/
+
+## Estado
+
+`index.html` es por ahora una **portada provisoria** (marcada como "Sitio en preparacion",
+con `noindex`). El sitio definitivo todavia no esta en el repo: su HTML vive en un artifact
+de Claude cuya exportacion esta deshabilitada, asi que falta conseguir el archivo.
+
+Cuando se consiga, reemplaza a `index.html` tal cual, sin cambiar nada mas.
+
 ## Contenido
 
-- `index.html` — el sitio completo en un solo archivo: HTML, CSS y JS propios, sin dependencias ni build. Los videos, fotos y logos van embebidos en base64, por eso el archivo es grande.
+- `index.html` — portada provisoria. Un solo archivo, sin dependencias ni build.
+- `.nojekyll` — desactiva el procesamiento de Jekyll en GitHub Pages, para que
+  el HTML se sirva tal cual.
 
-## Secciones
+## Secciones del sitio definitivo
 
 1. Hero con video de fondo
 2. Sobre nosotros (+ datos destacados y "Asi nos definimos")
@@ -19,7 +31,3 @@ Landing page de una sola pagina para Microlab (tecnologia aplicada al diagnostic
 ## Como verlo
 
 Abrir `index.html` en el navegador. No necesita servidor.
-
-## Deploy
-
-Al ser un unico archivo estatico, sirve cualquier hosting estatico (Netlify, Vercel, GitHub Pages, Cloudflare Pages) apuntando a la raiz del repo.

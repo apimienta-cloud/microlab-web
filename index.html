@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Microlab — Sitio en preparación</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#23B9C3;
+    --navy:#021923;
+    --navy-2:#0A2732;
+    --cream:#DCD7C8;
+    --cream-soft:#F3F1E9;
+    --grey:#8EA0A7;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html,body{height:100%}
+  body{
+    font-family:'Manrope',system-ui,-apple-system,'Segoe UI',sans-serif;
+    background:var(--navy);
+    color:var(--cream-soft);
+    display:grid;
+    place-items:center;
+    padding:32px;
+    position:relative;
+    overflow:hidden;
+  }
+  .glow{
+    position:absolute;
+    width:70vmax;height:70vmax;
+    border-radius:50%;
+    background:radial-gradient(circle, rgba(35,185,195,.20) 0%, rgba(35,185,195,0) 65%);
+    top:-18vmax;right:-18vmax;
+    pointer-events:none;
+  }
+  .glow.b{
+    top:auto;right:auto;
+    bottom:-26vmax;left:-22vmax;
+    background:radial-gradient(circle, rgba(220,215,200,.10) 0%, rgba(220,215,200,0) 65%);
+  }
+  main{position:relative;max-width:640px;text-align:center}
+  .kicker{
+    display:inline-block;
+    font-size:12px;
+    font-weight:800;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--teal);
+    border:1px solid rgba(35,185,195,.35);
+    border-radius:999px;
+    padding:7px 16px 6px;
+    margin-bottom:34px;
+  }
+  h1{
+    font-size:clamp(40px,9vw,76px);
+    font-weight:800;
+    letter-spacing:-.04em;
+    line-height:.95;
+    color:var(--cream-soft);
+  }
+  h1 span{color:var(--teal)}
+  .rule{
+    width:64px;height:3px;
+    background:var(--teal);
+    border-radius:2px;
+    margin:30px auto;
+  }
+  p.lede{
+    font-size:clamp(17px,2.4vw,21px);
+    line-height:1.6;
+    color:var(--cream);
+    font-weight:400;
+  }
+  p.lede strong{font-weight:800;color:var(--cream-soft)}
+  footer{
+    margin-top:46px;
+    font-size:13.5px;
+    color:var(--grey);
+    line-height:1.7;
+  }
+  footer .dot{opacity:.45;margin:0 8px}
+  @media (max-width:520px){
+    .rule{margin:24px auto}
+    footer .dot{display:block;height:0;overflow:hidden;margin:2px 0}
+  }
+</style>
+</head>
+<body>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="glow b" aria-hidden="true"></div>
+  <main>
+    <span class="kicker">Sitio en preparación</span>
+    <h1>Llegamos más lejos,<br><span>mirando de cerca</span></h1>
+    <div class="rule" aria-hidden="true"></div>
+    <p class="lede">Desde hace 20 años impulsamos la tecnología aplicada a soluciones de <strong>diagnóstico clínico</strong> en laboratorios e instituciones de salud en Uruguay.</p>
+    <footer>
+      Microlab <span class="dot">·</span> Montevideo, Uruguay <span class="dot">·</span> Diciembre 2026
+    </footer>
+  </main>
+</body>
+</html>
