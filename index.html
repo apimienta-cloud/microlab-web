@@ -494,9 +494,9 @@ html.js-ready .reveal.scale.in{transform:translateY(0) scale(1);}
       <h2 class="reveal" style="transition-delay:.05s">Convertimos la tecnología global en acciones para los laboratorios</h2>
       <p class="reveal" style="transition-delay:.1s">Llevamos más de dos décadas siendo representantes de marcas líderes en tecnología aplicada a brindar soluciones en el laboratorio.</p>
       <p class="reveal" style="transition-delay:.15s">Trabajamos junto a quienes hacen posible el diagnóstico todos los días, desde la implementación y la capacitación, hasta el soporte y la resolución de cada necesidad.</p>
-      <div class="stats-row" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:18px; margin-top:34px">
-        <div class="stat-card reveal" style="transition-delay:.05s; background:var(--navy); border:0; padding:36px 30px 32px; border-radius:var(--radius)"><div class="stat-num" data-target="400" data-suffix="+" style="font-size:clamp(58px,9vw,108px); line-height:.88; letter-spacing:-.035em; color:var(--teal)">0</div><div class="stat-label" style="color:var(--cream); font-size:15.5px; margin-top:12px">Equipos instalados</div></div>
-        <div class="stat-card reveal" style="transition-delay:.12s; background:var(--navy); border:0; padding:36px 30px 32px; border-radius:var(--radius)"><div class="stat-num" data-target="20" style="font-size:clamp(58px,9vw,108px); line-height:.88; letter-spacing:-.035em; color:var(--teal)">0</div><div class="stat-label" style="color:var(--cream); font-size:15.5px; margin-top:12px">Años de trayectoria</div></div>
+      <div class="stats-row" style="display:grid; grid-template-columns:1fr 1fr; gap:0; margin-top:46px; border-top:1px solid rgba(2,25,35,.14)">
+        <div class="stat-card reveal" style="transition-delay:.05s; background:none; border:0; border-radius:0; box-shadow:none; border-right:1px solid rgba(2,25,35,.14); padding:32px 36px 14px 0"><i class="stat-rule" style="display:block; width:30px; height:3px; border-radius:2px; background:var(--teal); margin-bottom:20px"></i><div class="stat-num" data-target="400" data-suffix="+" style="font-size:clamp(52px,7.4vw,86px); line-height:.9; letter-spacing:-.042em; color:var(--navy)">0</div><div class="stat-label" style="color:var(--grey); font-size:15px; font-weight:600; margin-top:11px">Equipos instalados</div></div>
+        <div class="stat-card reveal" style="transition-delay:.14s; background:none; border:0; border-radius:0; box-shadow:none; padding:32px 0 14px 36px"><i class="stat-rule" style="display:block; width:30px; height:3px; border-radius:2px; background:var(--teal); margin-bottom:20px"></i><div class="stat-num" data-target="20" style="font-size:clamp(52px,7.4vw,86px); line-height:.9; letter-spacing:-.042em; color:var(--navy)">0</div><div class="stat-label" style="color:var(--grey); font-size:15px; font-weight:600; margin-top:11px">Años de trayectoria</div></div>
       </div>
     </div>
     <div class="keywords-panel reveal scale" style="transition-delay:.1s; margin-top:46px">
@@ -609,47 +609,65 @@ html.js-ready .reveal.scale.in{transform:translateY(0) scale(1);}
 <!-- ============ SERVICIOS ============ -->
 <section class="servicios" id="servicios">
   <div class="wrap">
-    <div class="sect-head">
-      <div class="kicker reveal">Servicios</div>
-      <h2 class="reveal" style="transition-delay:.05s">De la implementación al soporte, en cada etapa</h2>
-    </div>
     <style>
-      .serv-acc{display:grid;gap:14px;max-width:960px;margin:0 auto}
-      .serv-acc details{background:#fff;border:1px solid rgba(2,25,35,.1);border-radius:var(--radius);overflow:hidden;transition:border-color .35s var(--ease),box-shadow .35s var(--ease)}
-      .serv-acc details[open]{border-color:var(--teal);box-shadow:0 20px 48px -30px rgba(2,25,35,.5)}
-      .serv-acc summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:18px;padding:22px 24px;font-weight:700;font-size:clamp(18px,2.1vw,24px);color:var(--ink);transition:color .3s var(--ease)}
-      .serv-acc summary:hover{color:var(--teal-deep)}
-      .serv-acc summary::-webkit-details-marker{display:none}
-      .serv-acc .serv-n{font-size:13px;letter-spacing:.14em;color:var(--teal);font-weight:800;min-width:30px}
-      .serv-acc .serv-t{flex:1}
-      .serv-acc .serv-plus{width:28px;height:28px;border-radius:50%;border:1px solid rgba(2,25,35,.2);position:relative;flex:none;transition:transform .4s var(--ease),background .35s var(--ease),border-color .35s var(--ease)}
-      .serv-acc .serv-plus::before,.serv-acc .serv-plus::after{content:"";position:absolute;left:8px;right:8px;top:50%;height:1.6px;background:var(--ink);transform:translateY(-50%);transition:background .35s var(--ease),opacity .3s var(--ease)}
-      .serv-acc .serv-plus::after{transform:translateY(-50%) rotate(90deg)}
-      .serv-acc details[open] .serv-plus{background:var(--teal);border-color:var(--teal);transform:rotate(180deg)}
-      .serv-acc details[open] .serv-plus::before{background:#fff}
-      .serv-acc details[open] .serv-plus::after{opacity:0}
-      .serv-acc .serv-body{padding:0 24px 26px 72px;color:var(--grey);font-size:16.5px;line-height:1.68}
-      .serv-acc .serv-body p{margin:0}
-      .serv-acc mark{background:linear-gradient(transparent 60%, rgba(35,185,195,.38) 60%);color:var(--ink);font-weight:600;padding:0 2px}
-      @media (max-width:680px){.serv-acc summary{padding:18px 20px;gap:12px}.serv-acc .serv-body{padding:0 20px 22px 20px}}
+      .serv-layout{display:grid; grid-template-columns:minmax(290px,.85fr) 1.15fr; gap:72px; align-items:start}
+      .serv-aside{position:sticky; top:132px}
+      .serv-aside .kicker{justify-content:flex-start}
+      .serv-aside h2{margin:0; font-size:clamp(30px,3.7vw,50px); line-height:1.05; letter-spacing:-.025em; color:var(--ink)}
+      .serv-list{border-top:1px solid rgba(2,25,35,.13)}
+      .serv-row{position:relative; display:grid; grid-template-columns:62px 1fr; align-items:start; padding:30px 6px 30px 0; border-bottom:1px solid rgba(2,25,35,.13); transition:padding-left .55s var(--ease)}
+      .serv-row::after{content:""; position:absolute; left:0; right:0; bottom:-1px; height:1px; background:var(--teal); transform:scaleX(0); transform-origin:left; transition:transform .65s var(--ease)}
+      .serv-row:hover::after{transform:scaleX(1)}
+      .serv-row:hover{padding-left:14px}
+      .serv-n{padding-top:10px; font-size:13px; font-weight:800; letter-spacing:.12em; color:var(--teal); font-variant-numeric:tabular-nums; transition:color .4s var(--ease),transform .55s var(--ease)}
+      .serv-row:hover .serv-n{color:var(--teal-deep); transform:translateY(-2px)}
+      .serv-c h3{margin:0 0 9px; font-size:clamp(21px,2.3vw,29px); font-weight:700; line-height:1.14; letter-spacing:-.018em; color:var(--ink)}
+      .serv-c p{margin:0; max-width:49ch; font-size:16.5px; line-height:1.7; color:var(--grey)}
+      .serv-c mark{background-color:transparent; background-image:linear-gradient(rgba(35,185,195,.42),rgba(35,185,195,.42)); background-repeat:no-repeat; background-position:0 92%; background-size:0 36%; color:var(--ink); font-weight:600; padding:0 1px; transition:background-size .95s var(--ease) .4s}
+      .serv-row.in .serv-c mark{background-size:100% 36%}
+      @media (max-width:960px){
+        .serv-layout{grid-template-columns:1fr; gap:36px}
+        .serv-aside{position:static}
+        .serv-row{grid-template-columns:46px 1fr; padding:24px 0}
+        .serv-row:hover{padding-left:0}
+        .serv-c p{font-size:15.5px}
+      }
     </style>
-    <div class="serv-acc reveal">
-      <details open>
-        <summary><span class="serv-n">01</span><span class="serv-t">Implementación</span><span class="serv-plus" aria-hidden="true"></span></summary>
-        <div class="serv-body"><p>Instalación y puesta en marcha de equipos y soluciones de diagnóstico, <mark>pensada para cada laboratorio</mark>.</p></div>
-      </details>
-      <details>
-        <summary><span class="serv-n">02</span><span class="serv-t">Capacitación</span><span class="serv-plus" aria-hidden="true"></span></summary>
-        <div class="serv-body"><p><mark>Formación continua</mark> de los equipos técnicos, para que cada profesional aproveche al máximo la tecnología.</p></div>
-      </details>
-      <details>
-        <summary><span class="serv-n">03</span><span class="serv-t">Soporte técnico</span><span class="serv-plus" aria-hidden="true"></span></summary>
-        <div class="serv-body"><p><mark>Respuesta rápida y disponibilidad constante</mark> ante cualquier necesidad del laboratorio.</p></div>
-      </details>
-      <details>
-        <summary><span class="serv-n">04</span><span class="serv-t">Resolución de necesidades</span><span class="serv-plus" aria-hidden="true"></span></summary>
-        <div class="serv-body"><p>Acompañamos cada proceso <mark>hasta resolver lo que el laboratorio necesita</mark>, sin vueltas.</p></div>
-      </details>
+    <div class="serv-layout">
+      <div class="serv-aside">
+        <div class="kicker reveal">Servicios</div>
+        <h2 class="reveal" style="transition-delay:.05s">De la implementación al soporte, en cada etapa</h2>
+      </div>
+      <div class="serv-list">
+        <article class="serv-row reveal" style="transition-delay:.06s">
+          <span class="serv-n">01</span>
+          <div class="serv-c">
+            <h3>Implementación</h3>
+            <p>Instalación y puesta en marcha de equipos y soluciones de diagnóstico, <mark>pensada para cada laboratorio</mark>.</p>
+          </div>
+        </article>
+        <article class="serv-row reveal" style="transition-delay:.13s">
+          <span class="serv-n">02</span>
+          <div class="serv-c">
+            <h3>Capacitación</h3>
+            <p><mark>Formación continua</mark> de los equipos técnicos, para que cada profesional aproveche al máximo la tecnología.</p>
+          </div>
+        </article>
+        <article class="serv-row reveal" style="transition-delay:.2s">
+          <span class="serv-n">03</span>
+          <div class="serv-c">
+            <h3>Soporte técnico</h3>
+            <p><mark>Respuesta rápida y disponibilidad constante</mark> ante cualquier necesidad del laboratorio.</p>
+          </div>
+        </article>
+        <article class="serv-row reveal" style="transition-delay:.27s">
+          <span class="serv-n">04</span>
+          <div class="serv-c">
+            <h3>Resolución de necesidades</h3>
+            <p>Acompañamos cada proceso <mark>hasta resolver lo que el laboratorio necesita</mark>, sin vueltas.</p>
+          </div>
+        </article>
+      </div>
     </div>
   </div>
 </section>
